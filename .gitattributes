@@ -1,0 +1,3 @@
+*.bat -text
+*.whl binary
+*.apk binary

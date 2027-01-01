@@ -27,3 +27,7 @@ It has no internet permission. The log leaves the phone only when you copy or sa
 ## Build
 
 `./build.sh` on Ubuntu (packages are listed in the script). `test/run.sh` tests the report. A build made with a different signing key can't update an installed copy.
+
+## Install from an offline computer
+
+[offline-installer](offline-installer) has ADB and install scripts for Windows and Linux. Start with its README.txt. After a new APK build, update its line in SHA256SUMS.txt.
