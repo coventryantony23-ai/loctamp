@@ -1,3 +1,5 @@
 *.bat -text
 *.whl binary
 *.apk binary
+*.exe binary
+desktop/dist/loctamp-linux binary
